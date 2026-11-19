@@ -15,6 +15,10 @@
 !statusline-command.sh
 !statusline.py
 
+# Hook scripts
+!hooks/
+!hooks/**
+
 # Global memory
 !memory/
 !memory/**
