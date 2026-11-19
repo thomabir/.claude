@@ -112,7 +112,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$HOME/.claude/hooks/block-attribution.py\"",
+            "command": "grep -qiE 'co-authored-by:[^\\\\]*(claude|anthropic)|generated with \\[?claude code' && { echo 'Blocked: the command contains model attribution. Remove the Co-Authored-By or Generated-with line and run it again.' >&2; exit 2; } || exit 0",
+            "shell": "bash",
             "onFailure": "block"
           }
         ]
