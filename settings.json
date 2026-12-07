@@ -44,10 +44,6 @@
       "mcp__partsbox__create_project",
       "mcp__partsbox__add_project_entries"
     ],
-    "ask": [
-      "mcp__partsbox__update_project",
-      "mcp__partsbox__update_project_entries"
-    ],
     "deny": [
       "Bash(sudo:*)",
       "Bash(chmod *777*)",
@@ -98,6 +94,10 @@
       "mcp__partsbox__get_image_resource",
       "mcp__partsbox__get_file_resource"
     ],
+    "ask": [
+      "mcp__partsbox__update_project",
+      "mcp__partsbox__update_project_entries"
+    ],
     "defaultMode": "auto"
   },
   "attribution": {
@@ -141,10 +141,36 @@
   "effortLevel": "high",
   "modelSettings": {
     "claude-sonnet-5": {
-      "effortLevel": "medium"
+      "effortLevel": "medium",
+      "autoCompactWindow": 1000000
     },
     "claude-opus-5": {
-      "effortLevel": "low"
+      "effortLevel": "low",
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-2": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-haiku-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-1": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-8": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-7": {
+      "autoCompactWindow": 1000000
     }
   },
   "tui": "fullscreen",
