@@ -5,6 +5,7 @@
 # Core config
 !.gitignore
 !CLAUDE.md
+!LICENSE
 !settings.json
 
 # Agents
