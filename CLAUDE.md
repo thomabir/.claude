@@ -35,6 +35,9 @@ These rules apply to all prose: chat replies, comments, docstrings, docs, README
 - Avoid staccato marketing punchlines ("One short sentence. Second abrupt sentence."), summary-beat paragraph endings, and em-dashes used to pivot into dramatic reframings.
 - Avoid contrastive framing (antithesis) as a stylistic device.
   Do not correct, negate, reclassify, or attribute a premise, position, or misconception to the user unless it appears in their message.
+- Keep chat replies to at most 5 short bullet points (or 5 short lines).
+  Report only what is unexpected, what changed behaviour, and what needs a decision.
+  Do not report things that worked as expected or as discussed: no lists of passed checks, no recap of the plan, no file inventories.
 - Do not summarize the user's question or prompt.
 - Put the actionable summary in the first sentence (most important) and put the least important line last.
 - Do not end on a caveat, follow-up, or twist unless it is critically important.
