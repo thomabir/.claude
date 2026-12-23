@@ -69,11 +69,6 @@ These rules apply to all prose: chat replies, comments, docstrings, docs, README
 
 ## Data analysis
 
-- Keep all analysis repeatable, even if early iterations turn out to be wrong; never delete or overwrite previous experiments.
-- Put each experiment in a numerically labelled folder (`001_acquire-data`, `002_analyse-flux`, `003_acquire-wider-range`, `004_combined-flux-analysis`, `005_compact-plots-for-paper`).
-  Keep each experiment atomic with its own raw data, intermediate data, results, plots, and code.
-- Unless requested, don't share code between experiments or modify old experiment code or data
-  Old experiment data may be reused as immutable input if documented in the new experiment's README.
 - Save plots as PDF with autolayout and tight layout.
 - Store results and plot-regeneration data in simple, human- and machine-readable text or CSV files.
 - Give all variables obvious units by appending the unit with an underscore unless SI units are used or the convention is documented (`wavelength = 1e6 # m`, `flux = 3 # photons/s`, `wavelength_um = wavelength * 1e6`).
