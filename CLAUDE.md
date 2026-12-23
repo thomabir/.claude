@@ -9,6 +9,7 @@ Style: Clear, simple, concise, ADHD-friendly.
 - Never add model or LLM attribution to commits, code comments, or PR descriptions.
 - Before writing or committing to a public repository, verify it does not contain names, paths, data, or other content from private projects.
 - Run builds and git as single commands without pipes or `cd` (`make -C <repo> <target>`, `git -C <repo> <command>`), because auto mode often denies compound commands.
+- When working in a cloud directory, make sure to redirect caches, build files or other temporary files, especially numerous and large ones, to `$TMPDIR`. Before doing that, you should ask the user whether switching to a non-synced directory like `~/code` and using a git host would be prefered.
 
 ## Code
 
