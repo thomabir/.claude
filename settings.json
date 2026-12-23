@@ -1,4 +1,9 @@
 {
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
   "permissions": {
     "allow": [
       "WebSearch",
@@ -100,11 +105,7 @@
     ],
     "defaultMode": "auto"
   },
-  "attribution": {
-    "commit": "",
-    "pr": "",
-    "sessionUrl": false
-  },
+  "model": "sonnet",
   "hooks": {
     "PreToolUse": [
       {
@@ -120,7 +121,6 @@
       }
     ]
   },
-  "model": "opus",
   "statusLine": {
     "type": "command",
     "command": "bash \"$HOME/.claude/statusline-command.sh\""
@@ -149,9 +149,11 @@
       "autoCompactWindow": 1000000
     },
     "claude-opus-5-5": {
+      "effortLevel": "high",
       "autoCompactWindow": 1000000
     },
     "claude-sonnet-5-5": {
+      "effortLevel": "medium",
       "autoCompactWindow": 1000000
     },
     "claude-fable-5-2": {
@@ -175,5 +177,6 @@
   },
   "tui": "fullscreen",
   "timeFormat": "24-hour-utc",
+  "theme": "dark",
   "agentPushNotifEnabled": true
 }
